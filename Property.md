@@ -6,4 +6,4 @@
 * 切换总金额货币类型
 
 ## 代码逻辑
-主要js: [addCard.js](addCard.js)
+主要js: [addCard.js](https://github.com/Cuber-Feng/bookkeeping/blob/main/js/addCard.js)
